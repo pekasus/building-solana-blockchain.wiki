@@ -8,3 +8,4 @@ First we will do a literary review to find out what information is out there and
 
 Please add links to read here:
 * [Soldate](https://www.soldate.org/)
+* [Proplets](https://nakamotoinstitute.org/proplets-devices-for-controlling-property)
